@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "project": "Portfolio Website",
+    "description": "Portfolio",
+    "technologies": "React, Material-UI, JavaScript",
+    "link": "https://spiffy-ganache-3303fc.netlify.app/about",
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 2,
+    "project": "Broms Website",
+    "description": "School Website",
+    "technologies": "React, JavaScript",
+    "link": "https://brilliant-hamster-163e9b.netlify.app/",
+    "image": "https://picsum.photos/200/200"
+  },
+  {
+    "id": 3,
+    "project": "E-commerce Platform",
+    "description": "Business platform",
+    "technologies": "React, Material-UI, JavaScript",
+    "link": "coming soon",
+    "image": "https://via.placeholder.com/150"
+  }
+]
